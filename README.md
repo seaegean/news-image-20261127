@@ -71,9 +71,10 @@ drawn programmatically with Python/PIL.
 
 ## Run
 
-`main.ts` is a deterministic, stdlib-only program (Node 22, no network).
-It reads `entry.png` from the repository and writes an identical copy to
-the output directory (default `/output/entry.png`).
+`main.ts` is a deterministic, stdlib-only program (Node 22+, no network).
+It reads `entry.png` from the repository, writes an identical copy to
+the output directory (default `/output/entry.png`), and re-reads the
+copy to confirm it matches before finishing.
 
 ```sh
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
